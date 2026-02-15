@@ -1,10 +1,33 @@
-- 👋 Hi, I’m @Y7oo1997
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# برنامج حساب حركة المنتجات
 
-<!---
-Y7oo1997/Y7oo1997 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+هذا المشروع يحتوي على برنامج بسيط بلغة Python لحساب:
+- **الدخالات**
+- **الخارجات**
+- **المسترجع**
+- **المتبقي في المخزون**
+- **تقرير شهري**
+
+## المتطلبات
+- Python 3.8+
+
+## طريقة الاستخدام
+
+### 1) تسجيل حركة جديدة
+```bash
+python3 inventory_calculator.py add --date 2026-02-01 --product "سكر" --type in --quantity 100
+python3 inventory_calculator.py add --date 2026-02-03 --product "سكر" --type out --quantity 20
+python3 inventory_calculator.py add --date 2026-02-05 --product "سكر" --type return --quantity 5
+```
+
+### 2) عرض المتبقي الحالي لكل المنتجات
+```bash
+python3 inventory_calculator.py stock
+```
+
+### 3) عرض تقرير شهر محدد
+```bash
+python3 inventory_calculator.py month --month 2026-02
+```
+
+## أين تحفظ البيانات؟
+يتم حفظ جميع الحركات داخل ملف `transactions.csv` تلقائيًا.
